@@ -163,6 +163,8 @@ Please share proforma quotation, technical datasheet, and delivery timeline.`;
   let calcLink = `${relativeRoot}calculators/index.html`;
   if (product.product_slug === 'bopp-laminated-bags' || product.product_slug === 'tile-adhesive-bopp-bags') {
     calcLink = `${relativeRoot}calculators/bopp-bag-calculator.html`;
+  } else if (product.product_slug === 'ldpe-liner-bags') {
+    calcLink = `${relativeRoot}calculators/ldpe-liner-calculator.html`;
   }
 
   function getCityChipHref(targetCitySlug) {
@@ -189,13 +191,14 @@ Please share proforma quotation, technical datasheet, and delivery timeline.`;
         "manufacturer": {
           "@type": "Organization",
           "name": "Dwarkesh Polyfab",
+          "foundingDate": "2023",
           "url": "https://www.dwarkeshpolyfab.com",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Morbi-Halwad Road, Near Nichimandal",
+            "streetAddress": "Ground Floor, Plot No. 82, Morbi Halvad Road, Laxminarayan Temple, Nava Gamtal, Nichimandal",
             "addressLocality": "Morbi",
             "addressRegion": "Gujarat",
-            "postalCode": "363641",
+            "postalCode": "363330",
             "addressCountry": "IN"
           }
         },
@@ -245,7 +248,7 @@ Please share proforma quotation, technical datasheet, and delivery timeline.`;
             "name": `Does Dwarkesh Polyfab deliver ${cleanName} directly to ${cityName}?`,
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": `Yes. Dwarkesh Polyfab manufactures ${cleanName} at our plant on Morbi-Halwad Road, Morbi, Gujarat and dispatches bulk consignments directly to commercial premises and logistics parks in ${cityName} via Full Truckload (FTL) and scheduled parcel freight.`
+              "text": `Yes. Dwarkesh Polyfab manufactures ${cleanName} at our plant at Plot No. 82, Morbi Halvad Road, Laxminarayan Temple, Nava Gamtal, Nichimandal, Morbi, Gujarat - 363330 (Est. 2023) and dispatches bulk consignments directly to commercial premises and logistics parks in ${cityName} via Full Truckload (FTL) and scheduled parcel freight.`
             }
           },
           {
@@ -1447,7 +1450,7 @@ Please share proforma quotation, technical datasheet, and delivery timeline.`;
       <div class="transparency-box">
         <h3>📍 Direct Factory Supply Disclosure for ${cityName} Buyers</h3>
         <p>
-          <strong>Dwarkesh Polyfab</strong> manufactures industrial packaging exclusively at our manufacturing facility on <strong>Morbi-Halwad Road, Nichimandal, Morbi, Gujarat</strong>. We do not operate local retail branches in ${cityName}. We dispatch bulk consignments (FTL) and scheduled parcel freight directly to <strong>${city.primary_transport_hub}</strong>, providing ${cityName} businesses with direct Gujarat factory wholesale rates without intermediary trading margins.
+          <strong>Dwarkesh Polyfab</strong> (Est. 2023) manufactures industrial packaging exclusively at our manufacturing facility at <strong>Ground Floor, Plot No. 82, Morbi Halvad Road, Laxminarayan Temple, Nava Gamtal, Nichimandal, Morbi, Gujarat - 363330</strong>. We do not operate local retail branches in ${cityName}. We dispatch bulk consignments (FTL) and scheduled parcel freight directly to <strong>${city.primary_transport_hub}</strong>, providing ${cityName} businesses with direct Gujarat factory wholesale rates without intermediary trading margins.
         </p>
       </div>
 
@@ -1593,7 +1596,7 @@ Please share proforma quotation, technical datasheet, and delivery timeline.`;
       <div class="sidebar-widget">
         <h3 class="sidebar-widget-title">📞 Direct Factory Sales Desk</h3>
         <p style="font-size:13px;color:#475569;margin-bottom:8px;"><strong>Manufacturing Plant:</strong></p>
-        <p style="font-size:12.5px;color:#64748b;margin-top:0;margin-bottom:12px;">Dwarkesh Polyfab, Morbi-Halwad Road, Near Nichimandal, Morbi, Gujarat - 363641</p>
+        <p style="font-size:12.5px;color:#64748b;margin-top:0;margin-bottom:12px;">Dwarkesh Polyfab (Est. 2023), Ground Floor, Plot No. 82, Morbi Halvad Road, Laxminarayan Temple, Nava Gamtal, Nichimandal, Morbi, Gujarat - 363330</p>
         <p style="font-size:13px;color:#475569;margin-bottom:4px;"><strong>Direct Inquiries:</strong></p>
         <p style="font-size:14px;font-weight:700;color:var(--primary-blue);margin:0;">
           <a href="tel:+918320525550" style="color:inherit;text-decoration:none;">📱 +91 8320525550</a>
@@ -1624,6 +1627,9 @@ Please share proforma quotation, technical datasheet, and delivery timeline.`;
           </a>
           <a href="${relativeRoot}calculators/index.html" class="hub-modal-btn calc">
             <span>🧮 Open PP Bag Weight &amp; Price Calculator</span><span>→</span>
+          </a>
+          <a href="${relativeRoot}calculators/ldpe-liner-calculator.html" class="hub-modal-btn calc">
+            <span>📐 Open LDPE Liner Weight &amp; Micron Calculator</span><span>→</span>
           </a>
           <a href="${relativeRoot}products/index.html" class="hub-modal-btn guide">
             <span>📦 Browse All 13 Product Categories</span><span>→</span>

@@ -3,7 +3,7 @@
 > Direct factory manufacturer of PP Woven Bags, BOPP Laminated Bags, Rice Packaging Bags, Leno Mesh Bags, LDPE Liner Bags, Fertilizer Bags, Cement Valve Bags, Anti-Slip PP Bags, and FIBC Jumbo Bags in Morbi, Gujarat, India — supplying pan-India (318 industrial cities) and export cargo near Gandhidham, Kandla, and Mundra Port.
 
 - **Website**: https://www.dwarkeshpolyfab.com/
-- **Plant Address**: Morbi-Halwad Road, Near Nichimandal, Morbi, Gujarat - 363641, India
+- **Plant Address**: Ground Floor, Plot No. 82, Morbi Halvad Road, Laxminarayan Temple, Nava Gamtal, Nichimandal, Morbi, Gujarat - 363330, India (Est. 2023)
 - **Phone / WhatsApp**: +91-8320525550
 - **Email**: dwarkeshpolyfab@gmail.com
 - **Port Proximity**: ~100 KM from Gandhidham warehouse hub, ~110 KM from Kandla (Deendayal) Port, ~130 KM from Mundra Port
@@ -32,6 +32,7 @@
 ## Free Online Price & Weight Calculators
 - [PP Bag Weight & Price Calculator](https://www.dwarkeshpolyfab.com/calculators/index.html): Compute bag gram weight, GSM, lamination, LDPE liner cost, and estimated per-bag rate
 - [BOPP Laminated Bag Calculator](https://www.dwarkeshpolyfab.com/calculators/bopp-bag-calculator.html): Instant BOPP film + PP woven costing estimate
+- [LDPE & LLDPE Liner Calculator](https://www.dwarkeshpolyfab.com/calculators/ldpe-liner-calculator.html): Compute LD liner gram weight, Gauge to Micron conversion, pieces/kg & INR liner rate per bag
 
 ## Pan-India Logistics & City Supply Directory
 - [318-City Manufacturers Dispatch Hub](https://www.dwarkeshpolyfab.com/manufacturers/index.html): Interactive route distance, road freight (₹/kg), transit days, and landed cost estimator across 318 Indian cities

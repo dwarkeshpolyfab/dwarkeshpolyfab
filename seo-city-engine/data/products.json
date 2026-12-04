@@ -563,11 +563,11 @@
   },
   {
     "product_id": "DP-PROD-013",
-    "product_name": "Laminated PP Woven Bags",
-    "clean_name": "Laminated PP Bags",
+    "product_name": "Extrusion Laminated PP Woven Sacks",
+    "clean_name": "Extrusion Laminated Sacks",
     "product_slug": "laminated-pp-bags",
-    "category": "Laminated Bags",
-    "description": "Extrusion coated laminated PP woven bags for moisture-sensitive products like sugar, grains, chemicals, and fertilizers. Features ultra-low moisture permeability and enhanced burst resistance.",
+    "category": "Extrusion Coated Woven Sacks",
+    "description": "Direct PP/LDPE extrusion-coated woven sacks (15-25 GSM milky or natural barrier coat) for moisture-sensitive sugar, grains, fertilizers, and bulk chemicals. Zero cylinder wait time with up to 6-color flexo printing.",
     "capacity_options": [
       "25 kg",
       "50 kg"
