@@ -1,16 +1,16 @@
 window.DP_CALCULATOR_RATES = {
   pp: {
     quality: {
-      janta: 114,
-      silver: 118,
-      gold: 130,
-      natural: 173
+      janta: 106,
+      silver: 111,
+      gold: 120,
+      natural: 160
     },
 
     lamination: {
       none: 0,
-      natural: 210,
-      milky: 140
+      natural: 200,
+      milky: 135
     },
 
     printing: {
