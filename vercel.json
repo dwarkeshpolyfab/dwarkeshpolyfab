@@ -71,6 +71,136 @@
       "source": "/products/25-kg-onetime-use-bag.html",
       "destination": "/blog/one-time-use-25kg-pp-bag.html",
       "permanent": true
+    },
+    {
+      "source": "/manufacturers/anti-slip-bags",
+      "destination": "/products/anti-slip-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/anti-slip-bags/",
+      "destination": "/products/anti-slip-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/bopp-laminated-bags",
+      "destination": "/products/bopp-laminated-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/bopp-laminated-bags/",
+      "destination": "/products/bopp-laminated-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/cement-bags",
+      "destination": "/products/cement-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/cement-bags/",
+      "destination": "/products/cement-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/fertilizer-bags",
+      "destination": "/products/fertilizer-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/fertilizer-bags/",
+      "destination": "/products/fertilizer-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/jumbo-bags",
+      "destination": "/products/jumbo-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/jumbo-bags/",
+      "destination": "/products/jumbo-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/laminated-pp-bags",
+      "destination": "/products/bopp-laminated-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/laminated-pp-bags/",
+      "destination": "/products/bopp-laminated-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/ldpe-liner-bags",
+      "destination": "/products/ldpe-liner-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/ldpe-liner-bags/",
+      "destination": "/products/ldpe-liner-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/leno-bags",
+      "destination": "/products/leno-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/leno-bags/",
+      "destination": "/products/leno-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/multicolour-pp-woven-bags",
+      "destination": "/products/multicolour-pp-woven-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/multicolour-pp-woven-bags/",
+      "destination": "/products/multicolour-pp-woven-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/pp-woven-bags",
+      "destination": "/products/pp-woven-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/pp-woven-bags/",
+      "destination": "/products/pp-woven-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/printed-pp-bags",
+      "destination": "/products/printed-pp-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/printed-pp-bags/",
+      "destination": "/products/printed-pp-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/rice-packaging-bags",
+      "destination": "/products/rice-packaging-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/rice-packaging-bags/",
+      "destination": "/products/rice-packaging-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/tile-adhesive-bopp-bags",
+      "destination": "/products/tile-adhesive-bopp-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers/tile-adhesive-bopp-bags/",
+      "destination": "/products/tile-adhesive-bopp-bags.html",
+      "permanent": true
     }
   ],
   "headers": [
