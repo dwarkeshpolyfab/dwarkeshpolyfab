@@ -73,6 +73,206 @@
       "permanent": true
     },
     {
+      "source": "/blog/pp-bag-costing-guide.html",
+      "destination": "/blog/pp-bag-price.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bag-costing-guide.html",
+      "destination": "/blog/pp-bag-price.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pp-bags-mumbai.html",
+      "destination": "/blog/pp_bag_in_MUMBAI.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pp_bag_in_mumbai.html",
+      "destination": "/blog/pp_bag_in_MUMBAI.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp_bag_in_mumbai.html",
+      "destination": "/blog/pp_bag_in_MUMBAI.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp_bag_in_MUMBAI.html",
+      "destination": "/blog/pp_bag_in_MUMBAI.html",
+      "permanent": true
+    },
+    {
+      "source": "/40kg-biomass-pellet-bag-22x32.html",
+      "destination": "/blog/40kg-biomass-pellet-bag-22x32.html",
+      "permanent": true
+    },
+    {
+      "source": "/50kg-pp-bag-manufacturer.html",
+      "destination": "/blog/50kg-pp-bag-manufacturer.html",
+      "permanent": true
+    },
+    {
+      "source": "/anti-slip-bags-for-export.html",
+      "destination": "/blog/anti-slip-bags-for-export.html",
+      "permanent": true
+    },
+    {
+      "source": "/biomass-packaging-bags.html",
+      "destination": "/blog/biomass-packaging-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/biomass-pellet-packaging-for-export.html",
+      "destination": "/blog/biomass-pellet-packaging-for-export.html",
+      "permanent": true
+    },
+    {
+      "source": "/bopp-bag-price-calculator-guide.html",
+      "destination": "/blog/bopp-bag-price-calculator-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/bulk-rice-bag-gandhidham-24x36.html",
+      "destination": "/blog/bulk-rice-bag-gandhidham-24x36.html",
+      "permanent": true
+    },
+    {
+      "source": "/capsacks-packaging-bags.html",
+      "destination": "/blog/capsacks-packaging-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/crude-oil-to-plastic-process.html",
+      "destination": "/blog/crude-oil-to-plastic-process.html",
+      "permanent": true
+    },
+    {
+      "source": "/fertilizer-bag-selection.html",
+      "destination": "/blog/fertilizer-bag-selection.html",
+      "permanent": true
+    },
+    {
+      "source": "/fibc-jumbo-bag.html",
+      "destination": "/blog/fibc-jumbo-bag.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-order-custom-printed-bags.html",
+      "destination": "/blog/how-to-order-custom-printed-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/ldpe-liner-bags-guide.html",
+      "destination": "/blog/ldpe-liner-bags-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/leno-bags-ultimate-guide.html",
+      "destination": "/blog/leno-bags-ultimate-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/multicolour-24x36-bag-ranchi.html",
+      "destination": "/blog/multicolour-24x36-bag-ranchi.html",
+      "permanent": true
+    },
+    {
+      "source": "/one-time-use-25kg-pp-bag.html",
+      "destination": "/blog/one-time-use-25kg-pp-bag.html",
+      "permanent": true
+    },
+    {
+      "source": "/pan-india-pp-woven-bags-manufacturer-freight-cost-guide.html",
+      "destination": "/blog/pan-india-pp-woven-bags-manufacturer-freight-cost-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bag-dhrol-jamnagar.html",
+      "destination": "/blog/pp-bag-dhrol-jamnagar.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bag-gandhidham-kutch-blog.html",
+      "destination": "/blog/pp-bag-gandhidham-kutch-blog.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bag-gondal.html",
+      "destination": "/blog/pp-bag-gondal.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bag-in-surat.html",
+      "destination": "/blog/pp-bag-in-surat.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bag-price-calculator.html",
+      "destination": "/blog/pp-bag-price-calculator.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bag-price-in-kutch.html",
+      "destination": "/blog/pp-bag-price-in-kutch.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bag-price.html",
+      "destination": "/blog/pp-bag-price.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bags-madhya-pradesh.html",
+      "destination": "/blog/pp-bags-madhya-pradesh.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bags-pithampur.html",
+      "destination": "/blog/pp-bags-pithampur.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-bags-war-impact-2026.html",
+      "destination": "/blog/pp-bags-war-impact-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-plain-bags.html",
+      "destination": "/blog/pp-plain-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp-vs-bopp-bags.html",
+      "destination": "/blog/pp-vs-bopp-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/pp_bag_in_amreli.html",
+      "destination": "/blog/pp_bag_in_amreli.html",
+      "permanent": true
+    },
+    {
+      "source": "/rice-packaging-guide.html",
+      "destination": "/blog/rice-packaging-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/sugar-packaging-pp-bags.html",
+      "destination": "/blog/sugar-packaging-pp-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/top-10-pp-bag-manufactures-in-india.html",
+      "destination": "/blog/top-10-pp-bag-manufactures-in-india.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-gsm-in-pp-bags.html",
+      "destination": "/blog/what-is-gsm-in-pp-bags.html",
+      "permanent": true
+    },
+    {
       "source": "/manufacturers/anti-slip-bags",
       "destination": "/products/anti-slip-bags.html",
       "permanent": true
